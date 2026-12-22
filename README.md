@@ -5,7 +5,7 @@
 | Apartado | Respuesta |
 | --- | --- |
 | Nombre de la aplicación | Armario Futbolero |
-| Integrantes | Daniel Morón Márquez (proyecto individual) |
+| Integrantes | Daniel Morón Márquez |
 | ¿Qué hace? | Permite gestionar una colección de camisetas de fútbol. Se pueden marcar como compradas o deseadas y ver el total gastado. |
 | Colección principal y sus campos | Camisetas: id, equipo, precio, talla y comprada |
 | Qué se puede añadir, eliminar y modificar | Añadir y eliminar camisetas, y cambiar entre comprada y deseada |
